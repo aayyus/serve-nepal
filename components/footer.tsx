@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           <div>
-            <h3 className="font-bold text-lg mb-4">LaptopHub</h3>
+            <h3 className="font-bold text-lg mb-4">Serve Nepal</h3>
             <p className="text-muted-foreground text-sm">
               Your destination for premium laptops and cutting-edge technology.
             </p>
@@ -41,7 +41,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-border pt-8 text-center text-muted-foreground text-sm">
-          <p>&copy; 2024 LaptopHub. All rights reserved.</p>
+          <p>&copy; 2024 Serve Nepal. All rights reserved.</p>
         </div>
       </div>
     </footer>

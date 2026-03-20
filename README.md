@@ -1,4 +1,4 @@
-# LaptopHub - Premium Laptop Brand Website
+# Serve Nepal - Premium Laptop Brand Website
 
 A full-stack e-commerce website for a laptop brand with a public storefront and secure admin dashboard for managing products.
 
@@ -154,7 +154,7 @@ public/images/
 ## Customization
 
 ### Change Brand Name
-Update "LaptopHub" references in:
+Update "Serve Nepal" references in:
 - `components/header.tsx`
 - `components/footer.tsx`
 - `app/layout.tsx` (metadata)

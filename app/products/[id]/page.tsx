@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: PageProps) {
   if (!product) return { title: 'Product Not Found' }
 
   return {
-    title: `${product.name} - LaptopHub`,
+    title: `${product.name} - Serve Nepal`,
     description: product.description,
   }
 }

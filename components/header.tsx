@@ -15,7 +15,7 @@ export default function Header() {
           <div className="w-8 h-8 bg-primary rounded flex items-center justify-center font-bold text-primary-foreground">
             L
           </div>
-          <span className="text-xl font-bold">LaptopHub</span>
+          <span className="text-xl font-bold">Serve Nepal</span>
         </Link>
         
         <nav className="flex items-center gap-8">

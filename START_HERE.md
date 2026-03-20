@@ -1,4 +1,4 @@
-# 🚀 LaptopHub - Start Here!
+# 🚀 Serve Nepal - Start Here!
 
 Welcome to your new e-commerce website! This document will get you started in minutes.
 
@@ -290,7 +290,7 @@ See DEPLOYMENT.md for detailed instructions.
 
 ## You're All Set! 🎉
 
-Your LaptopHub e-commerce site is ready to go!
+Your Serve Nepal e-commerce site is ready to go!
 
 ### Next: Read QUICKSTART.md for detailed instructions
 

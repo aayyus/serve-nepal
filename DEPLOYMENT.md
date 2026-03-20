@@ -1,6 +1,6 @@
-# Deployment Guide for LaptopHub
+# Deployment Guide for Serve Nepal
 
-Complete guide to deploy your LaptopHub e-commerce site to production.
+Complete guide to deploy your Serve Nepal e-commerce site to production.
 
 ## Prerequisites
 
@@ -21,9 +21,9 @@ Vercel is the optimal choice for Next.js applications.
 # If not already in git:
 git init
 git add .
-git commit -m "Initial commit: LaptopHub e-commerce site"
+git commit -m "Initial commit: Serve Nepal e-commerce site"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/laptophub.git
+git remote add origin https://github.com/YOUR_USERNAME/Serve Nepal.git
 git push -u origin main
 ```
 
@@ -53,7 +53,7 @@ Get these values from Supabase:
 
 1. Click "Deploy"
 2. Vercel builds and deploys automatically
-3. You'll get a live URL like `laptophub-xyz.vercel.app`
+3. You'll get a live URL like `Serve Nepal-xyz.vercel.app`
 4. Your site is live!
 
 ### Step 5: Verify Deployment
@@ -144,7 +144,7 @@ Edit these files and redeploy:
 ### Add Custom Domain (Vercel)
 
 1. In Vercel project → Settings → Domains
-2. Add your custom domain (e.g., `laptophub.com`)
+2. Add your custom domain (e.g., `Serve Nepal.com`)
 3. Follow DNS instructions
 4. Wait for SSL certificate (usually instant)
 
@@ -457,4 +457,4 @@ After successful deployment:
 
 ---
 
-**Your LaptopHub is now live!** Visit your domain and start selling laptops! 🎉
+**Your Serve Nepal is now live!** Visit your domain and start selling laptops! 🎉

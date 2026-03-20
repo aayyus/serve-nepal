@@ -1,4 +1,4 @@
-# LaptopHub - Project Summary
+# Serve Nepal - Project Summary
 
 ## What Was Built
 
@@ -43,7 +43,7 @@ A complete e-commerce platform for a premium laptop brand with a public storefro
 ## 📁 Project Structure
 
 ```
-LaptopHub/
+Serve Nepal/
 │
 ├── app/
 │   ├── page.tsx                    # Home page

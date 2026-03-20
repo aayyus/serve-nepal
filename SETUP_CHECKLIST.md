@@ -1,4 +1,4 @@
-# 🚀 LaptopHub Setup Checklist
+# 🚀 Serve Nepal Setup Checklist
 
 Complete these steps to get your site live!
 
@@ -163,4 +163,4 @@ Once you've completed this checklist:
 
 ---
 
-Good luck! Your LaptopHub site is ready to go! 🚀
+Good luck! Your Serve Nepal site is ready to go! 🚀

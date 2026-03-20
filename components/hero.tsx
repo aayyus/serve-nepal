@@ -12,7 +12,7 @@ export default function Hero() {
 
       <div className="relative z-10 text-center max-w-4xl">
         <h1 className="text-5xl md:text-7xl font-bold mb-6 text-balance">
-          Premium Laptops for Every Need
+           Laptops for Every Need
         </h1>
         
         <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-2xl mx-auto text-pretty">

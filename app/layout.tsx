@@ -8,7 +8,7 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'LaptopHub - Premium Laptops',
+  title: 'Serve Nepal - Premium Laptops',
   description: 'Discover premium laptops and cutting-edge technology for every need',
   generator: 'v0.app',
   icons: {

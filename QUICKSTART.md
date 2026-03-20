@@ -1,4 +1,4 @@
-# LaptopHub - Quick Start Guide
+# Serve Nepal - Quick Start Guide
 
 Get your laptop e-commerce site up and running in minutes!
 

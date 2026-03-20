@@ -9,8 +9,8 @@ import { Label } from '@/components/ui/label'
 import { MapPin, Phone, Mail, Clock } from 'lucide-react'
 
 export const metadata = {
-  title: 'Contact Us - LaptopHub',
-  description: 'Get in touch with LaptopHub. Visit our store, call us, or send us a message.',
+  title: 'Contact Us - Serve Nepal',
+  description: 'Get in touch with Serve Nepal. Visit our store, call us, or send us a message.',
 }
 
 export default function ContactPage() {
@@ -67,8 +67,8 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-medium">Email Us</h3>
                     <p className="text-muted-foreground text-sm mt-1">
-                      info@laptophub.com<br />
-                      support@laptophub.com
+                      info@Serve Nepal.com<br />
+                      support@Serve Nepal.com
                     </p>
                   </div>
                 </div>
@@ -98,7 +98,7 @@ export default function ContactPage() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="LaptopHub Location"
+                title="Serve Nepal Location"
               />
             </Card>
           </div>

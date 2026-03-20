@@ -7,7 +7,7 @@ import ProductCard from '@/components/product-card'
 import { Product } from '@/app/page'
 import { ChevronRight, Package } from 'lucide-react'
 import Link from 'next/link'
-
+   
 interface Props {
   params: Promise<{ slug: string }>
 }
@@ -23,11 +23,11 @@ export async function generateMetadata({ params }: Props) {
     .single()
 
   if (!category) {
-    return { title: 'Collection Not Found - LaptopHub' }
+    return { title: 'Collection Not Found - Serve Nepal' }
   }
 
   return {
-    title: `${category.name} Laptops - LaptopHub`,
+    title: `${category.name} Laptops - Serve Nepal`,
     description: category.description || `Browse our collection of ${category.name} laptops`,
   }
 }
